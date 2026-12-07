@@ -1,4 +1,6 @@
-<img src="./assets/banner.jpeg" alt="Banner GitHub" width="100%" height="250" />
+<p align="center">
+  <img src="./assets/banner.png" alt="Banner GitHub" width="100%" />
+</p>
 
 # Kelvyn Gustavo Humanes
 
