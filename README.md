@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner3.png" alt="Banner GitHub" width="100%" />
+  <img src="./assets/banner4.png" alt="Banner GitHub" width="100%" />
 </p>
 
 # Kelvyn Gustavo Humanes
