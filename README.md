@@ -23,5 +23,6 @@ Desenvolvedor **Back-end** focado em **Java** e **Spring Boot**, com interesse e
 
 ### 📌 Projetos em Destaque
 
-- **[blue-lock-api](https://github.com/kelvyn-devsec/blue-lock-api)** — API RESTful em Java e Spring Boot com PostgreSQL para gerenciamento e simulação de campeonatos, clubes, jogadores e treinadores.
-- **Geek Vault Management (GVM)** — Arquitetura e modelagem relacional (PostgreSQL) para gestão omnichannel de colecionáveis e e-commerce.
+- **[blue-lock-api](link)** — API REST para gerenciar campeonatos, clubes e jogadores.
+  `Java 25` `Spring Boot` `PostgreSQL` `JPA`
+  Destaques: modelagem relacional de [X], simulação de partidas, [testes/docs/etc].
