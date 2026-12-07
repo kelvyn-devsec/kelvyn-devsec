@@ -1,4 +1,4 @@
-![Banner GitHub](./assets/banner.jpg)
+![Banner GitHub](./assets/banner.jpeg)
 ### Olá, eu sou o Kelvyn 👋
 
 Desenvolvedor **Back-end** focado em **Java** e **Spring Boot**, com interesse em arquitetura de software, modelagem de bancos de dados relacionais e segurança da informação.
