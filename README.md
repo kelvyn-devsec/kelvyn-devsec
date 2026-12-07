@@ -1,4 +1,6 @@
-![Banner GitHub](./assets/banner.jpeg)
+<p align="center">
+  <img src="./assets/banner.jpeg" alt="Banner GitHub" width="100%" />
+</p>
 ### Olá, eu sou o Kelvyn 👋
 
 Desenvolvedor **Back-end** focado em **Java** e **Spring Boot**, com interesse em arquitetura de software, modelagem de bancos de dados relacionais e segurança da informação.
