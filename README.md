@@ -2,6 +2,10 @@
   <img src="./assets/banner.png" alt="Banner GitHub" width="100%" />
 </p>
 
+## ABOUT ME
+
+---
+
 Desenvolvedor **Back-end** focado em **Java** e **Spring Boot**, com interesse em arquitetura de software, modelagem de bancos de dados relacionais e segurança da informação.
 
 - 🔭 Trabalhando atualmente em: **Blue Lock API** e **Geek Vault Management (GVM)**
