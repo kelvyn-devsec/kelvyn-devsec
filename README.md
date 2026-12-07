@@ -1,9 +1,10 @@
+![Banner GitHub](./assets/banner.jpg)
 ### Olá, eu sou o Kelvyn 👋
 
 Desenvolvedor **Back-end** focado em **Java** e **Spring Boot**, com interesse em arquitetura de software, modelagem de bancos de dados relacionais e segurança da informação.
 
 - 🔭 Trabalhando atualmente em: **Blue Lock API** e **Geek Vault Management (GVM)**
-- 🌱 Aprofundando estudos em: **Spring Web**, **Spring Data JPA** **Spring Security**, **RabbitMQ**, **Apache Kafka** e **Cloud (Azure / AWS)**
+- 🌱 Aprofundando estudos em: **Spring Web**, **Spring Data JPA**, **Spring Security**, **RabbitMQ**, **Apache Kafka** e **Cloud (Azure / AWS)**
 - 🐧 Ambiente diário: **Fedora Linux (KDE)**, **PostgreSQL** e **DBeaver**
 
 ---
