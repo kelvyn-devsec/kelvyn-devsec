@@ -1,16 +1,24 @@
-## Hi there 👋
+### Olá, eu sou o Kelvyn 👋
 
-<!--
-**kelvyn-devsec/kelvyn-devsec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor **Back-end** focado em **Java** e **Spring Boot**, com interesse em arquitetura de software, modelagem de bancos de dados relacionais e segurança da informação.
 
-Here are some ideas to get you started:
+- 🔭 Trabalhando atualmente em: **Blue Lock API** e **Geek Vault Management (GVM)**
+- 🌱 Aprofundando estudos em: **Spring Web**, **Spring Data JPA** **Spring Security**, **RabbitMQ**, **Apache Kafka** e **Cloud (Azure / AWS)**
+- 🐧 Ambiente diário: **Fedora Linux (KDE)**, **PostgreSQL** e **DBeaver**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Stack Principal
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Fedora_Linux-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 📌 Projetos em Destaque
+
+- **[blue-lock-api](https://github.com/kelvyn-devsec/blue-lock-api)** — API RESTful em Java e Spring Boot com PostgreSQL para gerenciamento e simulação de campeonatos, clubes, jogadores e treinadores.
+- **Geek Vault Management (GVM)** — Arquitetura e modelagem relacional (PostgreSQL) para gestão omnichannel de colecionáveis e e-commerce.
