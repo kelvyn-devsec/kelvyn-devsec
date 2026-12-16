@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="192" viewBox="0 0 442 192" role="img" aria-labelledby="title description">
+  <title id="title">Projeto: blue-lock-api</title>
+  <desc id="description">API de gestão de clubes, jogadores, campeonatos e técnicos, com cálculo de desempenho por posição e arquitetura modular por funcionalidades.</desc>
+
+  <defs>
+    <clipPath id="cardClip2">
+      <rect width="442" height="192" rx="10" />
+    </clipPath>
+    <pattern id="seigaihaCard2" width="36" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 18 A18 18 0 0 1 36 18 M6 18 A12 12 0 0 1 30 18" fill="none" stroke="#E11D48" stroke-width="0.6" stroke-opacity="0.1" />
+    </pattern>
+  </defs>
+
+  <rect width="442" height="192" rx="10" fill="#111218" />
+
+  <g clip-path="url(#cardClip2)">
+    <!-- Ondas Seigaiha bem sutis na base -->
+    <rect x="0" y="132" width="442" height="60" fill="url(#seigaihaCard2)" opacity="0.65" />
+
+    <!-- Barra superior de janela -->
+    <rect x="0" y="0" width="442" height="34" fill="#15161E" />
+    <line x1="0" y1="34" x2="442" y2="34" stroke="#1F2029" stroke-width="1" />
+    <rect x="0" y="0" width="90" height="2" fill="#E11D48" />
+
+    <!-- 3 bolinhas -->
+    <circle cx="18" cy="17" r="3.2" fill="#E11D48" />
+    <circle cx="30" cy="17" r="3.2" fill="#4B5563" />
+    <circle cx="42" cy="17" r="3.2" fill="#4B5563" />
+
+    <!-- Nome do repositório -->
+    <text x="58" y="21" fill="#F3F4F6" font-family="Consolas, monospace" font-size="11.5" font-weight="700">blue-lock-api</text>
+
+    <!-- Status ativo pulsando -->
+    <circle cx="372" cy="17" r="3" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <text x="380" y="20.5" fill="#10B981" font-family="Consolas, monospace" font-size="9.5" font-weight="700">ACTIVE</text>
+
+    <!-- Cantos ornamentais kintsugi -->
+    <path d="M 416 40 H 434 V 58" fill="none" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1" />
+
+    <!-- Selo Hanko 弐 -->
+    <rect x="392" y="50" width="32" height="32" rx="4" fill="#0B0C10" stroke="#E11D48" stroke-width="1.3" />
+    <rect x="395.5" y="53.5" width="25" height="25" rx="2" fill="none" stroke="#E11D48" stroke-opacity="0.38" stroke-width="0.7" />
+    <text x="408" y="71" text-anchor="middle" fill="#E11D48" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">弐</text>
+
+    <!-- Descrição -->
+    <text x="20" y="64" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="12.5">API de gestão de clubes, jogadores, campeonatos e</text>
+    <text x="20" y="84" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="12.5">técnicos, com <tspan fill="#F3F4F6" font-weight="700">cálculo de desempenho</tspan> por posição e</text>
+    <text x="20" y="104" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="12.5"><tspan fill="#F3F4F6" font-weight="700">arquitetura modular</tspan> por funcionalidades.</text>
+
+    <line x1="20" y1="124" x2="422" y2="124" stroke="#1F2029" stroke-width="1" />
+
+    <!-- Chips técnicos -->
+    <rect x="20" y="140" width="84" height="24" rx="5" fill="#0B0C10" stroke="#E11D48" stroke-opacity="0.48" />
+    <text x="62" y="155.5" text-anchor="middle" fill="#F3F4F6" font-family="Consolas, monospace" font-size="9.5">Spring Boot</text>
+
+    <rect x="112" y="140" width="66" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="145" y="155.5" text-anchor="middle" fill="#D1D5DB" font-family="Consolas, monospace" font-size="9.5">Modular</text>
+
+    <rect x="186" y="140" width="66" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="219" y="155.5" text-anchor="middle" fill="#D1D5DB" font-family="Consolas, monospace" font-size="9.5">REST API</text>
+
+    <!-- CTA -->
+    <text x="422" y="156" text-anchor="end" fill="#E11D48" font-family="Consolas, monospace" font-size="10.5" font-weight="700">ver repositório ↗<animate attributeName="fill-opacity" values="0.72;1;0.72" dur="3.3s" repeatCount="indefinite" /></text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="441" height="191" rx="10" fill="none" stroke="#1F2029" stroke-width="1" />
+</svg>

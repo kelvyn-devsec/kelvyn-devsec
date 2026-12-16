@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="768" viewBox="0 0 900 768" role="img" aria-labelledby="title description">
+  <title id="title">Kelvyn Gustavo Humanes — Sobre, Stack e Projetos</title>
+  <desc id="description">Painel unificado em estilo pergaminho japonês moderno com seções em destaque 自己紹介 • SOBRE, 技術スタック • STACK e 主要プロジェクト • PROJETOS EM DESTAQUE.</desc>
+
+  <defs>
+    <clipPath id="scrollClip">
+      <rect width="900" height="768" rx="12" />
+    </clipPath>
+
+    <!-- Padrão japonês Seigaiha bem sutil -->
+    <pattern id="seigaihaScroll" width="44" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 22 A22 22 0 0 1 44 22 M7 22 A15 15 0 0 1 37 22 M14 22 A8 8 0 0 1 30 22" fill="none" stroke="#E11D48" stroke-width="0.65" stroke-opacity="0.09" />
+      <path d="M-22 11 A22 22 0 0 1 22 11 M-15 11 A15 15 0 0 1 15 11 M22 11 A22 22 0 0 1 66 11 M29 11 A15 15 0 0 1 59 11" fill="none" stroke="#E11D48" stroke-width="0.65" stroke-opacity="0.07" />
+    </pattern>
+
+    <radialGradient id="scrollGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="1" />
+      <stop offset="60%" stop-color="#E11D48" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="kintsugiLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#1F2029" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="sumieStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0" />
+      <stop offset="20%" stop-color="#E11D48" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.45" />
+      <stop offset="80%" stop-color="#E11D48" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0" />
+    </linearGradient>
+
+    <path id="sakuraPetal" d="M 0,-5.5 C 3.2,-4.2 5,-0.8 3.2,3 C 1.6,5.6 0,4.5 0,3.4 C 0,4.5 -1.6,5.6 -3.2,3 C -5,-0.8 -3.2,-4.2 0,-5.5 Z" />
+  </defs>
+
+  <!-- Fundo principal do pergaminho -->
+  <rect width="900" height="768" rx="12" fill="#0B0C10" />
+
+  <!-- Camada decorativa de fundo -->
+  <g clip-path="url(#scrollClip)">
+    <!-- Ondas Seigaiha sutis -->
+    <rect width="900" height="768" fill="url(#seigaihaScroll)" />
+
+    <!-- Brilho carmesim respirando ao fundo -->
+    <ellipse cx="450" cy="360" rx="440" ry="320" fill="url(#scrollGlow)" opacity="0.06">
+      <animate attributeName="opacity" values="0.04;0.09;0.04" dur="7s" repeatCount="indefinite" />
+    </ellipse>
+
+    <!-- Moldura interna estilo pergaminho Kakemono -->
+    <line x1="14" y1="24" x2="14" y2="744" stroke="#1F2029" stroke-width="1" />
+    <line x1="886" y1="24" x2="886" y2="744" stroke="#1F2029" stroke-width="1" />
+    <!-- Traços sumi-e topo e base -->
+    <path d="M 120 8 Q 450 4 780 8" fill="none" stroke="url(#sumieStroke)" stroke-width="1.4" />
+    <path d="M 120 760 Q 450 764 780 760" fill="none" stroke="url(#sumieStroke)" stroke-width="1.4" />
+
+    <!-- Cantos ornamentais estilo kintsugi / kōshi -->
+    <!-- Superior esquerdo -->
+    <path d="M 8 34 V 8 H 34" fill="none" stroke="#E11D48" stroke-opacity="0.7" stroke-width="1.5" />
+    <path d="M 12 24 L 22 16 L 28 19 L 42 10" fill="none" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="0.9" />
+    <!-- Superior direito -->
+    <path d="M 866 8 H 892 V 34" fill="none" stroke="#E11D48" stroke-opacity="0.7" stroke-width="1.5" />
+    <path d="M 888 24 L 878 16 L 872 19 L 858 10" fill="none" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="0.9" />
+    <!-- Inferior esquerdo -->
+    <path d="M 8 734 V 760 H 34" fill="none" stroke="#E11D48" stroke-opacity="0.7" stroke-width="1.5" />
+    <path d="M 12 744 L 22 752 L 28 749 L 42 758" fill="none" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="0.9" />
+    <!-- Inferior direito -->
+    <path d="M 866 760 H 892 V 734" fill="none" stroke="#E11D48" stroke-opacity="0.7" stroke-width="1.5" />
+    <path d="M 888 744 L 878 752 L 872 749 L 858 758" fill="none" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="0.9" />
+
+    <!-- Losangos carmesim nos trilhos laterais marcando as 3 seções -->
+    <polygon points="14,47 18,51 14,55 10,51" fill="#E11D48" />
+    <polygon points="886,47 890,51 886,55 882,51" fill="#E11D48" />
+    <polygon points="14,354 18,358 14,362 10,358" fill="#E11D48" />
+    <polygon points="886,354 890,358 886,362 882,358" fill="#E11D48" />
+    <polygon points="14,714 18,718 14,722 10,718" fill="#E11D48" />
+    <polygon points="886,714 890,718 886,722 882,718" fill="#E11D48" />
+
+    <!-- 6 pétalas de sakura caindo suavemente ao longo de todo o pergaminho -->
+    <g opacity="0.28">
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="65 -20" to="275 790" dur="22s" begin="-3s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" fill="#FDA4AF" transform="scale(0.9)">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite" />
+        </use>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="240 -25" to="470 790" dur="26s" begin="-11s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" fill="#E11D48" transform="scale(0.8)">
+          <animateTransform attributeName="transform" type="rotate" from="45" to="-315" dur="12s" repeatCount="indefinite" />
+        </use>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="430 -20" to="640 790" dur="20s" begin="-7s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" fill="#FDA4AF" transform="scale(0.85)">
+          <animateTransform attributeName="transform" type="rotate" from="15" to="375" dur="9.5s" repeatCount="indefinite" />
+        </use>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="610 -22" to="840 790" dur="24s" begin="-16s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" fill="#E11D48" transform="scale(0.75)">
+          <animateTransform attributeName="transform" type="rotate" from="110" to="-250" dur="11s" repeatCount="indefinite" />
+        </use>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="760 -20" to="940 790" dur="19s" begin="-5s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" fill="#FDA4AF" transform="scale(0.8)">
+          <animateTransform attributeName="transform" type="rotate" from="200" to="560" dur="13s" repeatCount="indefinite" />
+        </use>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="150 -25" to="360 790" dur="28s" begin="-19s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" fill="#E11D48" transform="scale(0.7)">
+          <animateTransform attributeName="transform" type="rotate" from="75" to="-285" dur="10.5s" repeatCount="indefinite" />
+        </use>
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- SEÇÃO 01 — TÓPICO EM DESTAQUE: 自己紹介 • SOBRE           -->
+  <!-- ========================================================= -->
+  <g id="section-sobre-header">
+    <rect x="32" y="24" width="836" height="54" rx="9" fill="#111218" stroke="#1F2029" stroke-width="1" />
+    <rect x="32.5" y="34" width="4" height="34" rx="2" fill="#E11D48" />
+    <line x1="36" y1="77.5" x2="260" y2="77.5" stroke="url(#kintsugiLine)" stroke-width="1.2" />
+
+    <!-- Selo Hanko 開発 -->
+    <rect x="48" y="36" width="30" height="30" rx="4" fill="#0B0C10" stroke="#E11D48" stroke-width="1.4" />
+    <rect x="51.5" y="39.5" width="23" height="23" rx="2" fill="none" stroke="#E11D48" stroke-opacity="0.4" stroke-width="0.7" />
+    <text x="63" y="55" text-anchor="middle" fill="#E11D48" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700">開発</text>
+
+    <!-- Título Principal em Destaque -->
+    <text x="90" y="57" fill="#F3F4F6" font-family="Segoe UI, sans-serif" font-size="18.5" font-weight="700" xml:space="preserve"><tspan fill="#E11D48">自己紹介</tspan><tspan fill="#4B5563"> • </tspan><tspan fill="#F3F4F6">SOBRE</tspan></text>
+
+    <!-- Prompt terminal discreto alinhado à direita com cursor colado -->
+    <text x="848" y="55" text-anchor="end" fill="#9CA3AF" font-family="Consolas, monospace" font-size="11.5" xml:space="preserve"><tspan fill="#E11D48" font-weight="700">01</tspan><tspan fill="#9CA3AF"> kelvyn@github</tspan><tspan fill="#6B7280">:~$</tspan><tspan fill="#D1D5DB"> whoami</tspan><tspan fill="#E11D48" dx="2">▌<animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1s" repeatCount="indefinite" /></tspan></text>
+  </g>
+
+  <!-- Card de Conteúdo: SOBRE -->
+  <g id="section-sobre-body">
+    <rect x="32" y="90" width="836" height="196" rx="10" fill="#111218" stroke="#1F2029" stroke-width="1" />
+    <!-- Canto kintsugi superior direito -->
+    <path d="M 840 94 H 862 V 114" fill="none" stroke="#D4AF37" stroke-opacity="0.38" stroke-width="1" />
+
+    <text x="56" y="122" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="13.5">Desenvolvedor back-end focado em <tspan fill="#F3F4F6" font-weight="700">Java e Spring Boot</tspan>, estudante de Análise e Desenvolvimento de Sistemas</text>
+    <text x="56" y="143" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="13.5">na <tspan fill="#F3F4F6" font-weight="700">FATEC Praia Grande</tspan>. Construo APIs RESTful robustas com PostgreSQL e uno engenharia de software,</text>
+    <text x="56" y="164" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="13.5">redes e cibersegurança na minha jornada para <tspan fill="#F3F4F6" font-weight="700">AppSec e DevSecOps</tspan>.</text>
+
+    <!-- Divisória interna com detalhe carmesim + ouro -->
+    <line x1="56" y1="182" x2="844" y2="182" stroke="#1F2029" stroke-width="1" />
+    <line x1="56" y1="182" x2="120" y2="182" stroke="#E11D48" stroke-opacity="0.65" stroke-width="1.2" />
+    <circle cx="124" cy="182" r="1.4" fill="#D4AF37" opacity="0.7" />
+
+    <!-- 4 linhas com marcadores #E11D48 -->
+    <circle cx="60" cy="204" r="2.8" fill="#E11D48" />
+    <text x="74" y="208" fill="#E11D48" font-family="Consolas, monospace" font-size="11.5" font-weight="700">AGORA</text>
+    <text x="200" y="208" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="12.5">Pulse Desk API e Blue Lock API</text>
+
+    <circle cx="60" cy="226" r="2.8" fill="#E11D48" />
+    <text x="74" y="230" fill="#E11D48" font-family="Consolas, monospace" font-size="11.5" font-weight="700">FORMAÇÃO</text>
+    <text x="200" y="230" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="12.5">Análise e Desenvolvimento de Sistemas • FATEC Praia Grande (2025–2027)</text>
+
+    <circle cx="60" cy="248" r="2.8" fill="#E11D48" />
+    <text x="74" y="252" fill="#E11D48" font-family="Consolas, monospace" font-size="11.5" font-weight="700">APROFUNDANDO</text>
+    <text x="200" y="252" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="12.5">Spring Security, RabbitMQ, Redis, Docker, Azure e AppSec / DevSecOps</text>
+
+    <circle cx="60" cy="270" r="2.8" fill="#E11D48" />
+    <text x="74" y="274" fill="#E11D48" font-family="Consolas, monospace" font-size="11.5" font-weight="700">IDIOMAS</text>
+    <text x="200" y="274" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="12.5">Português (Nativo) • Inglês (B1)</text>
+
+    <!-- Selo Hanko discreto no canto inferior direito do card Sobre -->
+    <rect x="822" y="242" width="30" height="30" rx="3.5" fill="#0B0C10" stroke="#E11D48" stroke-opacity="0.7" stroke-width="1.3" />
+    <rect x="825.5" y="245.5" width="23" height="23" rx="1.5" fill="none" stroke="#E11D48" stroke-opacity="0.32" stroke-width="0.7" />
+    <text x="837" y="261" text-anchor="middle" fill="#E11D48" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700">開発</text>
+  </g>
+
+  <!-- Divisor ornamental japonês com flor Sakura Mon pulsante -->
+  <g id="divider-sakura">
+    <line x1="64" y1="308" x2="424" y2="308" stroke="#1F2029" stroke-width="1" />
+    <line x1="476" y1="308" x2="836" y2="308" stroke="#1F2029" stroke-width="1" />
+    <line x1="360" y1="308" x2="424" y2="308" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1" />
+    <line x1="476" y1="308" x2="540" y2="308" stroke="#D4AF37" stroke-opacity="0.4" stroke-width="1" />
+    <g transform="translate(450, 308)">
+      <circle r="11" fill="#0B0C10" stroke="#E11D48" stroke-opacity="0.55" stroke-width="1" />
+      <g fill="#E11D48" opacity="0.85">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite" />
+        <ellipse cx="0" cy="-4.8" rx="2.1" ry="3.4" />
+        <ellipse cx="0" cy="-4.8" rx="2.1" ry="3.4" transform="rotate(72)" />
+        <ellipse cx="0" cy="-4.8" rx="2.1" ry="3.4" transform="rotate(144)" />
+        <ellipse cx="0" cy="-4.8" rx="2.1" ry="3.4" transform="rotate(216)" />
+        <ellipse cx="0" cy="-4.8" rx="2.1" ry="3.4" transform="rotate(288)" />
+      </g>
+      <circle r="1.8" fill="#D4AF37" />
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- SEÇÃO 02 — TÓPICO EM DESTAQUE: 技術スタック • STACK       -->
+  <!-- ========================================================= -->
+  <g id="section-stack-header">
+    <rect x="32" y="330" width="836" height="54" rx="9" fill="#111218" stroke="#1F2029" stroke-width="1" />
+    <rect x="32.5" y="340" width="4" height="34" rx="2" fill="#E11D48" />
+    <line x1="36" y1="383.5" x2="290" y2="383.5" stroke="url(#kintsugiLine)" stroke-width="1.2" />
+
+    <!-- Selo Hanko 技 -->
+    <rect x="48" y="342" width="30" height="30" rx="4" fill="#0B0C10" stroke="#E11D48" stroke-width="1.4" />
+    <rect x="51.5" y="345.5" width="23" height="23" rx="2" fill="none" stroke="#E11D48" stroke-opacity="0.4" stroke-width="0.7" />
+    <text x="63" y="362" text-anchor="middle" fill="#E11D48" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">技</text>
+
+    <!-- Título Principal em Destaque -->
+    <text x="90" y="363" fill="#F3F4F6" font-family="Segoe UI, sans-serif" font-size="18.5" font-weight="700" xml:space="preserve"><tspan fill="#E11D48">技術スタック</tspan><tspan fill="#4B5563"> • </tspan><tspan fill="#F3F4F6">STACK</tspan></text>
+
+    <!-- Prompt terminal discreto alinhado à direita com cursor colado -->
+    <text x="848" y="361" text-anchor="end" fill="#9CA3AF" font-family="Consolas, monospace" font-size="11.5" xml:space="preserve"><tspan fill="#E11D48" font-weight="700">02</tspan><tspan fill="#9CA3AF"> kelvyn@github</tspan><tspan fill="#6B7280">:~$</tspan><tspan fill="#D1D5DB"> cat stack.log</tspan><tspan fill="#E11D48" dx="2">▌<animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1s" repeatCount="indefinite" /></tspan></text>
+  </g>
+
+  <!-- Grade 2x2 da Stack -->
+  <g id="section-stack-grid">
+    <!-- Card 1: Back-end -->
+    <rect x="32" y="398" width="410" height="126" rx="10" fill="#111218" stroke="#1F2029" stroke-width="1" />
+    <rect x="50" y="398" width="64" height="2.5" rx="1.2" fill="#E11D48" />
+    <circle cx="54" cy="422" r="2.8" fill="#E11D48" />
+    <text x="66" y="426" fill="#F3F4F6" font-family="Consolas, monospace" font-size="11.5" font-weight="700">BACK-END</text>
+    <text x="424" y="426" text-anchor="end" fill="#6B7280" font-family="Segoe UI, sans-serif" font-size="11">基盤</text>
+    <line x1="50" y1="436" x2="424" y2="436" stroke="#1F2029" stroke-width="1" />
+    <!-- Chips Back-end -->
+    <rect x="50" y="448" width="61" height="24" rx="5" fill="#0B0C10" stroke="#E11D48" stroke-opacity="0.5" />
+    <text x="80.5" y="463.5" text-anchor="middle" fill="#F3F4F6" font-family="Consolas, monospace" font-size="10">Java 25</text>
+    <rect x="119" y="448" width="86" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="162.0" y="463.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Spring Boot</text>
+    <rect x="213" y="448" width="80" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="253.0" y="463.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Spring Web</text>
+    <rect x="301" y="448" width="111" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="356.5" y="463.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Spring Data JPA</text>
+    <rect x="50" y="480" width="111" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="105.5" y="495.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Spring Security</text>
+    <rect x="169" y="480" width="92" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="215.0" y="495.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Spring Cache</text>
+    <rect x="269" y="480" width="92" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="315.0" y="495.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">APIs RESTful</text>
+
+    <!-- Card 2: Dados e mensageria -->
+    <rect x="458" y="398" width="410" height="126" rx="10" fill="#111218" stroke="#1F2029" stroke-width="1" />
+    <rect x="476" y="398" width="64" height="2.5" rx="1.2" fill="#E11D48" />
+    <circle cx="480" cy="422" r="2.8" fill="#E11D48" />
+    <text x="492" y="426" fill="#F3F4F6" font-family="Consolas, monospace" font-size="11.5" font-weight="700">DADOS E MENSAGERIA</text>
+    <text x="850" y="426" text-anchor="end" fill="#6B7280" font-family="Segoe UI, sans-serif" font-size="11">通信</text>
+    <line x1="476" y1="436" x2="850" y2="436" stroke="#1F2029" stroke-width="1" />
+    <!-- Chips Dados -->
+    <rect x="476" y="448" width="80" height="24" rx="5" fill="#0B0C10" stroke="#E11D48" stroke-opacity="0.5" />
+    <text x="516.0" y="463.5" text-anchor="middle" fill="#F3F4F6" font-family="Consolas, monospace" font-size="10">PostgreSQL</text>
+    <rect x="564" y="448" width="80" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="604.0" y="463.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Oracle SQL</text>
+    <rect x="652" y="448" width="49" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="676.5" y="463.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Redis</text>
+    <rect x="709" y="448" width="68" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="743.0" y="463.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">RabbitMQ</text>
+    <rect x="476" y="480" width="55" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="503.5" y="495.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Flyway</text>
+
+    <!-- Card 3: Qualidade e infraestrutura -->
+    <rect x="32" y="540" width="410" height="126" rx="10" fill="#111218" stroke="#1F2029" stroke-width="1" />
+    <rect x="50" y="540" width="64" height="2.5" rx="1.2" fill="#E11D48" />
+    <circle cx="54" cy="564" r="2.8" fill="#E11D48" />
+    <text x="66" y="568" fill="#F3F4F6" font-family="Consolas, monospace" font-size="11.5" font-weight="700">QUALIDADE E INFRAESTRUTURA</text>
+    <text x="424" y="568" text-anchor="end" fill="#6B7280" font-family="Segoe UI, sans-serif" font-size="11">堅牢</text>
+    <line x1="50" y1="578" x2="424" y2="578" stroke="#1F2029" stroke-width="1" />
+    <!-- Chips Infra -->
+    <rect x="50" y="590" width="61" height="24" rx="5" fill="#0B0C10" stroke="#E11D48" stroke-opacity="0.5" />
+    <text x="80.5" y="605.5" text-anchor="middle" fill="#F3F4F6" font-family="Consolas, monospace" font-size="10">JUnit 5</text>
+    <rect x="119" y="590" width="61" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="149.5" y="605.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Mockito</text>
+    <rect x="188" y="590" width="105" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="240.5" y="605.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Testcontainers</text>
+    <rect x="301" y="590" width="55" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="328.5" y="605.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Docker</text>
+    <rect x="50" y="622" width="49" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="74.5" y="637.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Linux</text>
+    <rect x="107" y="622" width="111" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="162.5" y="637.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Microsoft Azure</text>
+
+    <!-- Card 4: Engenharia e ferramentas -->
+    <rect x="458" y="540" width="410" height="126" rx="10" fill="#111218" stroke="#1F2029" stroke-width="1" />
+    <rect x="476" y="540" width="64" height="2.5" rx="1.2" fill="#E11D48" />
+    <circle cx="480" cy="564" r="2.8" fill="#E11D48" />
+    <text x="492" y="568" fill="#F3F4F6" font-family="Consolas, monospace" font-size="11.5" font-weight="700">ENGENHARIA E FERRAMENTAS</text>
+    <text x="850" y="568" text-anchor="end" fill="#6B7280" font-family="Segoe UI, sans-serif" font-size="11">匠技</text>
+    <line x1="476" y1="578" x2="850" y2="578" stroke="#1F2029" stroke-width="1" />
+    <!-- Chips Engenharia -->
+    <rect x="476" y="590" width="74" height="24" rx="5" fill="#0B0C10" stroke="#E11D48" stroke-opacity="0.5" />
+    <text x="513.0" y="605.5" text-anchor="middle" fill="#F3F4F6" font-family="Consolas, monospace" font-size="10">MapStruct</text>
+    <rect x="558" y="590" width="55" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="585.5" y="605.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Lombok</text>
+    <rect x="621" y="590" width="61" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="651.5" y="605.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">UML 2.0</text>
+    <rect x="690" y="590" width="37" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="708.5" y="605.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Git</text>
+    <rect x="735" y="590" width="55" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="762.5" y="605.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">GitHub</text>
+    <rect x="476" y="622" width="61" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="506.5" y="637.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">DBeaver</text>
+    <rect x="545" y="622" width="61" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="575.5" y="637.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Postman</text>
+    <rect x="614" y="622" width="68" height="24" rx="5" fill="#0B0C10" stroke="#1F2029" />
+    <text x="648.0" y="637.5" text-anchor="middle" fill="#E5E7EB" font-family="Consolas, monospace" font-size="10">Insomnia</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- SEÇÃO 03 — TÓPICO EM DESTAQUE: 主要プロジェクト • PROJETOS -->
+  <!-- ========================================================= -->
+  <g id="section-projects-header">
+    <rect x="32" y="692" width="836" height="54" rx="9" fill="#111218" stroke="#1F2029" stroke-width="1" />
+    <rect x="32.5" y="702" width="4" height="34" rx="2" fill="#E11D48" />
+    <line x1="36" y1="745.5" x2="360" y2="745.5" stroke="url(#kintsugiLine)" stroke-width="1.2" />
+
+    <!-- Selo Hanko 作 -->
+    <rect x="48" y="704" width="30" height="30" rx="4" fill="#0B0C10" stroke="#E11D48" stroke-width="1.4" />
+    <rect x="51.5" y="707.5" width="23" height="23" rx="2" fill="none" stroke="#E11D48" stroke-opacity="0.4" stroke-width="0.7" />
+    <text x="63" y="724" text-anchor="middle" fill="#E11D48" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">作</text>
+
+    <!-- Título Principal em Destaque -->
+    <text x="90" y="725" fill="#F3F4F6" font-family="Segoe UI, sans-serif" font-size="18.5" font-weight="700" xml:space="preserve"><tspan fill="#E11D48">主要プロジェクト</tspan><tspan fill="#4B5563"> • </tspan><tspan fill="#F3F4F6">PROJETOS EM DESTAQUE</tspan></text>
+
+    <!-- Prompt terminal discreto alinhado à direita com cursor colado -->
+    <text x="848" y="723" text-anchor="end" fill="#9CA3AF" font-family="Consolas, monospace" font-size="11.5" xml:space="preserve"><tspan fill="#E11D48" font-weight="700">03</tspan><tspan fill="#9CA3AF"> kelvyn@github</tspan><tspan fill="#6B7280">:~$</tspan><tspan fill="#D1D5DB"> ls ./projects</tspan><tspan fill="#E11D48" dx="2">▌<animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1s" repeatCount="indefinite" /></tspan></text>
+  </g>
+
+  <!-- Borda externa do pergaminho -->
+  <rect x="0.5" y="0.5" width="899" height="767" rx="12" fill="none" stroke="#1F2029" stroke-width="1" />
+</svg>

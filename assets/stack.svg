@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="46" viewBox="0 0 900 46" role="img" aria-labelledby="title">
-  <title id="title">Terminal: stack.log</title>
-  <rect x="0.5" y="0.5" width="899" height="45" rx="8" fill="#111218" stroke="#1F2029" stroke-width="1" />
-  <rect x="1" y="10" width="3" height="26" rx="1.5" fill="#E11D48" />
-  <text x="20" y="28" fill="#D1D5DB" font-family="Consolas, monospace" font-size="13" xml:space="preserve"><tspan fill="#E11D48" font-weight="700">02</tspan><tspan fill="#F3F4F6"> kelvyn@github</tspan><tspan fill="#6B7280">:~$</tspan><tspan fill="#D1D5DB"> cat stack.log</tspan><tspan fill="#E11D48" dx="3">▌<animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1s" repeatCount="indefinite" /></tspan></text>
-  <text x="880" y="27" text-anchor="end" fill="#6B7280" font-family="Consolas, monospace" font-size="10.5">技術スタック • STACK</text>
-</svg>

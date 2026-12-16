@@ -1,24 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title description">
   <title id="title">Kelvyn Gustavo Humanes — Back-end Developer</title>
-  <desc id="description">Banner de perfil em tema escuro com portal Torii carmesim, pétalas de sakura, terminal animado e editor Kelvyn.java.</desc>
+  <desc id="description">Banner em tema japonês Neo-Edo com Portal Torii, lanternas chochin balançando, Monte Fuji, nuvens kumo, pétalas de sakura, terminal animado e Kelvyn.java.</desc>
 
   <defs>
     <clipPath id="bannerClip">
-      <rect width="900" height="300" rx="12" />
+      <rect width="900" height="320" rx="12" />
     </clipPath>
 
     <clipPath id="typingClip">
-      <rect x="104" y="234" width="346" height="22">
+      <rect x="104" y="244" width="346" height="22">
         <animate attributeName="width" calcMode="discrete" dur="7s" repeatCount="indefinite"
           values="0.0;6.6;13.2;19.8;26.5;33.1;39.7;46.3;52.9;59.5;66.2;72.8;79.4;86.0;92.6;99.2;105.8;112.5;119.1;125.7;132.3;138.9;145.5;152.2;158.8;165.4;172.0;178.6;185.2;191.8;198.5;205.1;211.7;218.3;224.9;231.5;238.2;244.8;251.4;258.0;264.6;271.2;277.8;284.5;291.1;297.7;304.3;310.9;317.5;324.2;330.8;337.4;346.0;0"
           keyTimes="0.0;0.01;0.02;0.03;0.04;0.05;0.06;0.07;0.08;0.09;0.1;0.11;0.12;0.13;0.14;0.15;0.16;0.17;0.18;0.19;0.2;0.21;0.22;0.23;0.24;0.25;0.26;0.27;0.28;0.29;0.3;0.31;0.32;0.33;0.34;0.35;0.36;0.37;0.38;0.39;0.4;0.41;0.42;0.43;0.44;0.45;0.46;0.47;0.48;0.49;0.5;0.51;0.52;0.94" />
       </rect>
     </clipPath>
 
-    <radialGradient id="crimsonGlow" cx="50%" cy="48%" r="52%">
+    <!-- Padrão japonês Seigaiha sutil -->
+    <pattern id="seigaiha" width="40" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 20 A20 20 0 0 1 40 20 M6 20 A14 14 0 0 1 34 20 M12 20 A8 8 0 0 1 28 20" fill="none" stroke="#E11D48" stroke-width="0.7" stroke-opacity="0.16" />
+      <path d="M-20 10 A20 20 0 0 1 20 10 M-14 10 A14 14 0 0 1 14 10 M20 10 A20 20 0 0 1 60 10 M26 10 A14 14 0 0 1 54 10" fill="none" stroke="#E11D48" stroke-width="0.7" stroke-opacity="0.12" />
+    </pattern>
+
+    <radialGradient id="crimsonGlow" cx="50%" cy="48%" r="54%">
       <stop offset="0%" stop-color="#E11D48" stop-opacity="1" />
-      <stop offset="55%" stop-color="#E11D48" stop-opacity="0.35" />
+      <stop offset="55%" stop-color="#E11D48" stop-opacity="0.32" />
       <stop offset="100%" stop-color="#E11D48" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.38" />
+      <stop offset="55%" stop-color="#E11D48" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#E11D48" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#881337" stop-opacity="0.95" />
     </radialGradient>
 
     <linearGradient id="kasagiGrad" x1="0" y1="0" x2="0" y2="1">
@@ -38,132 +56,217 @@
       <stop offset="100%" stop-color="#881337" />
     </linearGradient>
 
+    <linearGradient id="fujiGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E202B" />
+      <stop offset="100%" stop-color="#0B0C10" />
+    </linearGradient>
+
+    <linearGradient id="kintsugiGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.65" />
+      <stop offset="55%" stop-color="#E11D48" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </linearGradient>
+
     <path id="sakuraPetal" d="M 0,-5.5 C 3.2,-4.2 5,-0.8 3.2,3 C 1.6,5.6 0,4.5 0,3.4 C 0,4.5 -1.6,5.6 -3.2,3 C -5,-0.8 -3.2,-4.2 0,-5.5 Z" />
   </defs>
 
   <!-- Fundo principal -->
-  <rect width="900" height="300" rx="12" fill="#0B0C10" />
+  <rect width="900" height="320" rx="12" fill="#0B0C10" />
 
-  <!-- Camada de fundo animada (brilho radial + pétalas de sakura) -->
+  <!-- Camada atmosférica japonesa ao fundo -->
   <g clip-path="url(#bannerClip)">
+    <!-- Ondas Seigaiha bem sutis na parte inferior -->
+    <rect x="0" y="210" width="900" height="110" fill="url(#seigaiha)" opacity="0.55" />
+
     <!-- Brilho radial carmesim pulsando atrás do portal -->
-    <ellipse cx="450" cy="158" rx="400" ry="145" fill="url(#crimsonGlow)" opacity="0.10">
+    <ellipse cx="450" cy="166" rx="410" ry="150" fill="url(#crimsonGlow)" opacity="0.10">
       <animate attributeName="opacity" values="0.06;0.15;0.06" dur="6s" repeatCount="indefinite" />
     </ellipse>
 
-    <!-- 6 pétalas de sakura caindo devagar na diagonal -->
+    <!-- Lua cheia carmesim sutil ao centro -->
+    <circle cx="450" cy="170" r="64" fill="url(#moonGlow)" opacity="0.45">
+      <animate attributeName="opacity" values="0.32;0.55;0.32" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="450" cy="170" r="38" fill="#E11D48" fill-opacity="0.07" stroke="#E11D48" stroke-opacity="0.16" stroke-width="0.8" />
+
+    <!-- Silhueta minimalista do Monte Fuji -->
+    <path d="M 270 320 L 424 198 Q 450 189 476 198 L 630 320 Z" fill="url(#fujiGrad)" opacity="0.72" />
+    <path d="M 424 198 Q 450 189 476 198 L 490 210 L 474 206 L 462 214 L 450 205 L 438 214 L 426 206 L 410 210 Z" fill="#F3F4F6" fill-opacity="0.06" />
+
+    <!-- Nuvens japonesas (kumo) deslizando lentamente -->
+    <g opacity="0.38">
+      <path d="M 0 0 H 64 C 72 0 72 -8 64 -8 H 48 C 44 -8 44 -14 36 -14 H 14 C 6 -14 6 -6 14 -6 H 0 Z" fill="#1F2029">
+        <animateTransform attributeName="transform" type="translate" from="-90 132" to="950 132" dur="42s" begin="-14s" repeatCount="indefinite" />
+      </path>
+      <path d="M 0 0 H 82 C 92 0 92 -9 82 -9 H 60 C 54 -9 54 -16 44 -16 H 18 C 8 -16 8 -7 18 -7 H 0 Z" fill="#1F2029">
+        <animateTransform attributeName="transform" type="translate" from="960 226" to="-110 226" dur="52s" begin="-22s" repeatCount="indefinite" />
+      </path>
+    </g>
+
+    <!-- Traços sutis de Kintsugi nos cantos externos -->
+    <path d="M 4 294 L 22 282 L 32 286 L 54 270" fill="none" stroke="url(#kintsugiGrad)" stroke-width="1" opacity="0.65" />
+    <path d="M 896 294 L 878 282 L 868 286 L 846 270" fill="none" stroke="url(#kintsugiGrad)" stroke-width="1" opacity="0.65" />
+
+    <!-- 8 pétalas de sakura caindo devagar na diagonal -->
     <g opacity="0.35">
       <g>
-        <animateTransform attributeName="transform" type="translate" from="95 -20" to="255 320" dur="13s" begin="-1.5s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="85 -20" to="255 340" dur="13s" begin="-1.5s" repeatCount="indefinite" />
         <use href="#sakuraPetal" fill="#FDA4AF">
           <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite" />
         </use>
       </g>
       <g>
-        <animateTransform attributeName="transform" type="translate" from="240 -25" to="420 320" dur="15s" begin="-5.5s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="215 -25" to="395 340" dur="15.5s" begin="-5.5s" repeatCount="indefinite" />
         <use href="#sakuraPetal" fill="#E11D48" transform="scale(0.85)">
           <animateTransform attributeName="transform" type="rotate" from="40" to="-320" dur="11s" repeatCount="indefinite" />
         </use>
       </g>
       <g>
-        <animateTransform attributeName="transform" type="translate" from="385 -18" to="555 325" dur="12s" begin="-9s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="340 -18" to="515 345" dur="12.5s" begin="-9s" repeatCount="indefinite" />
         <use href="#sakuraPetal" fill="#FDA4AF" transform="scale(0.95)">
           <animateTransform attributeName="transform" type="rotate" from="15" to="375" dur="8.5s" repeatCount="indefinite" />
         </use>
       </g>
       <g>
-        <animateTransform attributeName="transform" type="translate" from="530 -22" to="700 320" dur="14s" begin="-3s" repeatCount="indefinite" />
-        <use href="#sakuraPetal" fill="#E11D48" transform="scale(0.9)">
+        <animateTransform attributeName="transform" type="translate" from="465 -22" to="640 340" dur="14.5s" begin="-3s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" fill="#E11D48" transform="scale(0.88)">
           <animateTransform attributeName="transform" type="rotate" from="120" to="-240" dur="10s" repeatCount="indefinite" />
         </use>
       </g>
       <g>
-        <animateTransform attributeName="transform" type="translate" from="655 -20" to="825 320" dur="16s" begin="-11s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="595 -20" to="770 340" dur="16s" begin="-11s" repeatCount="indefinite" />
         <use href="#sakuraPetal" fill="#FDA4AF" transform="scale(0.8)">
           <animateTransform attributeName="transform" type="rotate" from="200" to="560" dur="12s" repeatCount="indefinite" />
         </use>
       </g>
       <g>
-        <animateTransform attributeName="transform" type="translate" from="755 -25" to="920 318" dur="11.5s" begin="-6.5s" repeatCount="indefinite" />
-        <use href="#sakuraPetal" fill="#E11D48" transform="scale(0.75)">
+        <animateTransform attributeName="transform" type="translate" from="720 -25" to="895 338" dur="11.5s" begin="-6.5s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" fill="#E11D48" transform="scale(0.76)">
           <animateTransform attributeName="transform" type="rotate" from="80" to="-280" dur="9.5s" repeatCount="indefinite" />
+        </use>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="140 -22" to="310 342" dur="17s" begin="-12s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" fill="#FDA4AF" transform="scale(0.7)">
+          <animateTransform attributeName="transform" type="rotate" from="60" to="420" dur="13s" repeatCount="indefinite" />
+        </use>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" from="665 -18" to="845 342" dur="13.5s" begin="-2.2s" repeatCount="indefinite" />
+        <use href="#sakuraPetal" fill="#FDA4AF" transform="scale(0.82)">
+          <animateTransform attributeName="transform" type="rotate" from="30" to="-330" dur="9s" repeatCount="indefinite" />
         </use>
       </g>
     </g>
   </g>
 
-  <!-- Portal Torii moldurando todo o banner (área interna livre: x 78..822, y 90..268) -->
+  <!-- Portal Torii moldurando todo o banner (área interna livre: x 78..822, y 92..282) -->
   <g id="torii-portal">
     <!-- Pilares laterais (hashira) -->
-    <path d="M 44 44 L 62 44 L 65 262 L 41 262 Z" fill="url(#pillarGrad)" stroke="#15161E" stroke-width="1" />
-    <path d="M 838 44 L 856 44 L 859 262 L 835 262 Z" fill="url(#pillarGrad)" stroke="#15161E" stroke-width="1" />
-    <!-- Brilhos verticais sutis nos pilares -->
-    <line x1="49" y1="54" x2="47" y2="255" stroke="#FDA4AF" stroke-opacity="0.22" stroke-width="1.2" />
-    <line x1="843" y1="54" x2="841" y2="255" stroke="#FDA4AF" stroke-opacity="0.22" stroke-width="1.2" />
+    <path d="M 44 46 L 62 46 L 65 280 L 41 280 Z" fill="url(#pillarGrad)" stroke="#15161E" stroke-width="1" />
+    <path d="M 838 46 L 856 46 L 859 280 L 835 280 Z" fill="url(#pillarGrad)" stroke="#15161E" stroke-width="1" />
+    <line x1="49" y1="56" x2="47" y2="273" stroke="#FDA4AF" stroke-opacity="0.22" stroke-width="1.2" />
+    <line x1="843" y1="56" x2="841" y2="273" stroke="#FDA4AF" stroke-opacity="0.22" stroke-width="1.2" />
 
     <!-- Anéis superiores (daiwa) -->
-    <rect x="41" y="47" width="24" height="6" rx="1.5" fill="#15161E" />
-    <rect x="835" y="47" width="24" height="6" rx="1.5" fill="#15161E" />
+    <rect x="41" y="49" width="24" height="6" rx="1.5" fill="#15161E" />
+    <rect x="835" y="49" width="24" height="6" rx="1.5" fill="#15161E" />
 
-    <!-- Bases escuras (nemaki / kamebara) -->
-    <path d="M 38 258 H 68 L 72 286 H 34 Z" fill="#1F2029" stroke="#15161E" stroke-width="1" />
-    <path d="M 832 258 H 862 L 866 286 H 828 Z" fill="#1F2029" stroke="#15161E" stroke-width="1" />
-    <!-- Colares carmesim nas bases -->
-    <rect x="38" y="257" width="30" height="4.5" rx="1" fill="#E11D48" />
-    <rect x="832" y="257" width="30" height="4.5" rx="1" fill="#E11D48" />
-    <!-- Sombra de chão sob as bases -->
-    <line x1="30" y1="287" x2="76" y2="287" stroke="#2D2F3B" stroke-width="1.2" />
-    <line x1="824" y1="287" x2="870" y2="287" stroke="#2D2F3B" stroke-width="1.2" />
+    <!-- Bases escuras (nemaki) -->
+    <path d="M 38 276 H 68 L 72 306 H 34 Z" fill="#1F2029" stroke="#15161E" stroke-width="1" />
+    <path d="M 832 276 H 862 L 866 306 H 828 Z" fill="#1F2029" stroke="#15161E" stroke-width="1" />
+    <rect x="38" y="275" width="30" height="4.5" rx="1" fill="#E11D48" />
+    <rect x="832" y="275" width="30" height="4.5" rx="1" fill="#E11D48" />
+    <line x1="28" y1="307" x2="78" y2="307" stroke="#2D2F3B" stroke-width="1.2" />
+    <line x1="822" y1="307" x2="872" y2="307" stroke="#2D2F3B" stroke-width="1.2" />
 
     <!-- Viga secundária (nuki) -->
-    <rect x="26" y="66" width="848" height="12" rx="2" fill="url(#nukiGrad)" stroke="#15161E" stroke-width="1" />
-    <rect x="28" y="66.5" width="844" height="3" rx="1" fill="#15161E" opacity="0.55" />
-    <!-- Cunhas (kusabi) atravessando os pilares na viga nuki -->
-    <rect x="37" y="64.5" width="32" height="15" rx="1.5" fill="#15161E" />
-    <rect x="40" y="67" width="26" height="10" rx="1" fill="url(#nukiGrad)" />
-    <rect x="831" y="64.5" width="32" height="15" rx="1.5" fill="#15161E" />
-    <rect x="834" y="67" width="26" height="10" rx="1" fill="url(#nukiGrad)" />
+    <rect x="16" y="68" width="868" height="12" rx="2" fill="url(#nukiGrad)" stroke="#15161E" stroke-width="1" />
+    <rect x="18" y="68.5" width="864" height="3" rx="1" fill="#15161E" opacity="0.55" />
+    <!-- Cunhas (kusabi) -->
+    <rect x="37" y="66.5" width="32" height="15" rx="1.5" fill="#15161E" />
+    <rect x="40" y="69" width="26" height="10" rx="1" fill="url(#nukiGrad)" />
+    <rect x="831" y="66.5" width="32" height="15" rx="1.5" fill="#15161E" />
+    <rect x="834" y="69" width="26" height="10" rx="1" fill="url(#nukiGrad)" />
+
+    <!-- Lanterna Chōchin esquerda balançando suavemente -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-4 24 80;4 24 80;-4 24 80" dur="5.6s" repeatCount="indefinite" />
+      <line x1="24" y1="80" x2="24" y2="92" stroke="#D4AF37" stroke-opacity="0.6" stroke-width="1" />
+      <ellipse cx="24" cy="106" rx="12" ry="15" fill="#E11D48" opacity="0.16">
+        <animate attributeName="opacity" values="0.10;0.24;0.10" dur="3.6s" repeatCount="indefinite" />
+      </ellipse>
+      <rect x="19" y="91" width="10" height="3" rx="1" fill="#15161E" />
+      <rect x="17" y="94" width="14" height="23" rx="7" fill="url(#lanternGlow)" stroke="#881337" stroke-width="0.8">
+        <animate attributeName="opacity" values="0.82;1;0.82" dur="3.6s" repeatCount="indefinite" />
+      </rect>
+      <line x1="17.5" y1="101" x2="30.5" y2="101" stroke="#881337" stroke-width="0.7" />
+      <line x1="17.5" y1="106" x2="30.5" y2="106" stroke="#881337" stroke-width="0.7" />
+      <line x1="17.5" y1="111" x2="30.5" y2="111" stroke="#881337" stroke-width="0.7" />
+      <rect x="19" y="117" width="10" height="3" rx="1" fill="#15161E" />
+      <line x1="24" y1="120" x2="24" y2="128" stroke="#E11D48" stroke-width="1.2" stroke-opacity="0.75" />
+    </g>
+
+    <!-- Lanterna Chōchin direita balançando suavemente -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="4 876 80;-4 876 80;4 876 80" dur="6.2s" repeatCount="indefinite" />
+      <line x1="876" y1="80" x2="876" y2="92" stroke="#D4AF37" stroke-opacity="0.6" stroke-width="1" />
+      <ellipse cx="876" cy="106" rx="12" ry="15" fill="#E11D48" opacity="0.16">
+        <animate attributeName="opacity" values="0.10;0.24;0.10" dur="3.8s" repeatCount="indefinite" />
+      </ellipse>
+      <rect x="871" y="91" width="10" height="3" rx="1" fill="#15161E" />
+      <rect x="869" y="94" width="14" height="23" rx="7" fill="url(#lanternGlow)" stroke="#881337" stroke-width="0.8">
+        <animate attributeName="opacity" values="0.82;1;0.82" dur="3.8s" repeatCount="indefinite" />
+      </rect>
+      <line x1="869.5" y1="101" x2="882.5" y2="101" stroke="#881337" stroke-width="0.7" />
+      <line x1="869.5" y1="106" x2="882.5" y2="106" stroke="#881337" stroke-width="0.7" />
+      <line x1="869.5" y1="111" x2="882.5" y2="111" stroke="#881337" stroke-width="0.7" />
+      <rect x="871" y="117" width="10" height="3" rx="1" fill="#15161E" />
+      <line x1="876" y1="120" x2="876" y2="128" stroke="#E11D48" stroke-width="1.2" stroke-opacity="0.75" />
+    </g>
 
     <!-- Viga superior curva (kasagi): topo #15161E, corpo #E11D48 -->
     <path d="M 14 14 Q 450 44 886 14 L 880 25 Q 450 55 20 25 Z" fill="#15161E" stroke="#262833" stroke-width="0.9" />
     <path d="M 20 25 Q 450 55 880 25 L 871 39 Q 450 69 29 39 Z" fill="url(#kasagiGrad)" stroke="#15161E" stroke-width="1" />
-    <path d="M 24 27 Q 450 57 876 27" fill="none" stroke="#FDA4AF" stroke-opacity="0.32" stroke-width="1" />
+    <path d="M 24 27 Q 450 57 876 27" fill="none" stroke="#FDA4AF" stroke-opacity="0.34" stroke-width="1" />
 
     <!-- Placa central (gakuzuka) com kanji 開発 -->
-    <rect x="425" y="45" width="50" height="37" rx="3" fill="#15161E" stroke="#E11D48" stroke-width="1.5" />
-    <rect x="429" y="49" width="42" height="29" rx="1.5" fill="none" stroke="#E11D48" stroke-opacity="0.4" stroke-width="0.8" />
-    <text x="450" y="69" text-anchor="middle" fill="#F3F4F6" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">開発</text>
+    <rect x="424" y="46" width="52" height="38" rx="3" fill="#15161E" stroke="#E11D48" stroke-width="1.5" />
+    <rect x="428" y="50" width="44" height="30" rx="1.5" fill="none" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="0.8" />
+    <text x="450" y="71" text-anchor="middle" fill="#F3F4F6" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">開発</text>
   </g>
 
-  <!-- Conteúdo Esquerdo (x=82, área interna y=90..268) -->
+  <!-- Conteúdo Esquerdo (x=82, área interna y=92..282) -->
   <g id="left-content">
     <!-- Status verde #10B981 pulsando -->
-    <circle cx="87" cy="107" r="3.5" fill="#10B981" opacity="0.45">
+    <circle cx="87" cy="117" r="3.5" fill="#10B981" opacity="0.45">
       <animate attributeName="r" values="3.5;7.5;3.5" dur="2.2s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.5;0;0.5" dur="2.2s" repeatCount="indefinite" />
     </circle>
-    <circle cx="87" cy="107" r="3" fill="#10B981">
+    <circle cx="87" cy="117" r="3" fill="#10B981">
       <animate attributeName="opacity" values="1;0.55;1" dur="2.2s" repeatCount="indefinite" />
     </circle>
-    <text x="98" y="111" fill="#10B981" font-family="Consolas, monospace" font-size="11" xml:space="preserve"><tspan fill="#9CA3AF">~/kelvyn-devsec</tspan><tspan fill="#4B5563"> • </tspan><tspan fill="#10B981" font-weight="700">online</tspan><tspan fill="#4B5563"> • </tspan><tspan fill="#9CA3AF">Itanhaém, SP</tspan></text>
+    <text x="98" y="121" fill="#10B981" font-family="Consolas, monospace" font-size="11" xml:space="preserve"><tspan fill="#9CA3AF">~/kelvyn-devsec</tspan><tspan fill="#4B5563"> • </tspan><tspan fill="#10B981" font-weight="700">online</tspan><tspan fill="#4B5563"> • </tspan><tspan fill="#9CA3AF">Itanhaém, SP</tspan></text>
 
     <!-- Título -->
-    <text x="82" y="148" fill="#F3F4F6" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700">Kelvyn Gustavo Humanes</text>
+    <text x="82" y="158" fill="#F3F4F6" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700">Kelvyn Gustavo Humanes</text>
 
     <!-- Subtítulo -->
-    <text x="82" y="172" fill="#9CA3AF" font-family="Consolas, monospace" font-size="11" letter-spacing="0.4">BACK-END • JAVA 25 • SPRING BOOT • DEVSECOPS</text>
+    <text x="82" y="182" fill="#9CA3AF" font-family="Consolas, monospace" font-size="11" letter-spacing="0.4">BACK-END • JAVA 25 • SPRING BOOT • DEVSECOPS</text>
 
-    <!-- Linha divisória -->
-    <line x1="82" y1="190" x2="480" y2="190" stroke="#1F2029" stroke-width="1" />
+    <!-- Linha divisória com detalhe kintsugi discreto -->
+    <line x1="82" y1="200" x2="480" y2="200" stroke="#1F2029" stroke-width="1" />
+    <line x1="82" y1="200" x2="128" y2="200" stroke="#E11D48" stroke-opacity="0.7" stroke-width="1.2" />
+    <circle cx="132" cy="200" r="1.5" fill="#D4AF37" opacity="0.75" />
 
     <!-- Frase -->
-    <text x="82" y="216" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="13.5">APIs confiáveis, arquitetura modular e segurança.</text>
+    <text x="82" y="226" fill="#D1D5DB" font-family="Segoe UI, sans-serif" font-size="13.5">APIs confiáveis, arquitetura modular e segurança.</text>
 
     <!-- Terminal animado -->
-    <rect x="82" y="232" width="398" height="28" rx="6" fill="#111218" stroke="#1F2029" stroke-width="1" />
-    <text x="92" y="250" fill="#E11D48" font-family="Consolas, monospace" font-size="11" font-weight="700">&gt;</text>
-    <text x="104" y="250" fill="#F3F4F6" font-family="Consolas, monospace" font-size="11" textLength="344" lengthAdjust="spacing" clip-path="url(#typingClip)">rodando ( pulse-desk-api, blue-lock-api, devsecops )</text>
-    <rect x="451" y="240" width="6.5" height="13" rx="1" fill="#E11D48">
+    <rect x="82" y="242" width="398" height="28" rx="6" fill="#111218" stroke="#1F2029" stroke-width="1" />
+    <text x="92" y="260" fill="#E11D48" font-family="Consolas, monospace" font-size="11" font-weight="700">&gt;</text>
+    <text x="104" y="260" fill="#F3F4F6" font-family="Consolas, monospace" font-size="11" textLength="344" lengthAdjust="spacing" clip-path="url(#typingClip)">rodando ( pulse-desk-api, blue-lock-api, devsecops )</text>
+    <rect x="451" y="250" width="6.5" height="13" rx="1" fill="#E11D48">
       <animate attributeName="x" calcMode="discrete" dur="7s" repeatCount="indefinite"
         values="104.0;112.6;119.2;125.8;132.5;139.1;145.7;152.3;158.9;165.5;172.2;178.8;185.4;192.0;198.6;205.2;211.8;218.5;225.1;231.7;238.3;244.9;251.5;258.2;264.8;271.4;278.0;284.6;291.2;297.8;304.5;311.1;317.7;324.3;330.9;337.5;344.2;350.8;357.4;364.0;370.6;377.2;383.8;390.5;397.1;403.7;410.3;416.9;423.5;430.2;436.8;443.4;451.0;104.0"
         keyTimes="0.0;0.01;0.02;0.03;0.04;0.05;0.06;0.07;0.08;0.09;0.1;0.11;0.12;0.13;0.14;0.15;0.16;0.17;0.18;0.19;0.2;0.21;0.22;0.23;0.24;0.25;0.26;0.27;0.28;0.29;0.3;0.31;0.32;0.33;0.34;0.35;0.36;0.37;0.38;0.39;0.4;0.41;0.42;0.43;0.44;0.45;0.46;0.47;0.48;0.49;0.5;0.51;0.52;0.94" />
@@ -171,49 +274,49 @@
     </rect>
   </g>
 
-  <!-- Card Direito (x=505, y=96, 310x168) -->
+  <!-- Card Direito (x=505, y=104, 310x168) -->
   <g id="code-card">
-    <rect x="505" y="96" width="310" height="168" rx="10" fill="#111218" stroke="#1F2029" stroke-width="1" />
-    <path d="M 515 96 H 805 A 10 10 0 0 1 815 106 V 121 H 505 V 106 A 10 10 0 0 1 515 96 Z" fill="#15161E" />
-    <line x1="506" y1="121" x2="814" y2="121" stroke="#1F2029" stroke-width="1" />
+    <rect x="505" y="104" width="310" height="168" rx="10" fill="#111218" stroke="#1F2029" stroke-width="1" />
+    <path d="M 515 104 H 805 A 10 10 0 0 1 815 114 V 129 H 505 V 114 A 10 10 0 0 1 515 104 Z" fill="#15161E" />
+    <line x1="506" y1="129" x2="814" y2="129" stroke="#1F2029" stroke-width="1" />
 
     <!-- 3 bolinhas da janela -->
-    <circle cx="521" cy="108.5" r="3.2" fill="#E11D48" />
-    <circle cx="533" cy="108.5" r="3.2" fill="#4B5563" />
-    <circle cx="545" cy="108.5" r="3.2" fill="#4B5563" />
-    <text x="660" y="112" text-anchor="middle" fill="#9CA3AF" font-family="Consolas, monospace" font-size="10">Kelvyn.java</text>
+    <circle cx="521" cy="116.5" r="3.2" fill="#E11D48" />
+    <circle cx="533" cy="116.5" r="3.2" fill="#4B5563" />
+    <circle cx="545" cy="116.5" r="3.2" fill="#4B5563" />
+    <text x="660" y="120" text-anchor="middle" fill="#9CA3AF" font-family="Consolas, monospace" font-size="10">Kelvyn.java</text>
 
     <!-- Código Kelvyn.java -->
-    <text x="517" y="138" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">01</text>
-    <text x="536" y="138" fill="#F3F4F6" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#E11D48">public final class</tspan><tspan fill="#F3F4F6"> Kelvyn {</tspan></text>
+    <text x="517" y="146" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">01</text>
+    <text x="536" y="146" fill="#F3F4F6" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#E11D48">public final class</tspan><tspan fill="#F3F4F6"> Kelvyn {</tspan></text>
 
-    <text x="517" y="154" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">02</text>
-    <text x="536" y="154" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">role</tspan><tspan fill="#6B7280">  = </tspan><tspan fill="#F3F4F6">"Back-end Dev"</tspan><tspan fill="#6B7280">;</tspan></text>
+    <text x="517" y="162" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">02</text>
+    <text x="536" y="162" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">role</tspan><tspan fill="#6B7280">  = </tspan><tspan fill="#F3F4F6">"Back-end Dev"</tspan><tspan fill="#6B7280">;</tspan></text>
 
-    <text x="517" y="170" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">03</text>
-    <text x="536" y="170" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">stack</tspan><tspan fill="#6B7280"> = </tspan><tspan fill="#F3F4F6">"Java 25 • Spring Boot"</tspan><tspan fill="#6B7280">;</tspan></text>
+    <text x="517" y="178" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">03</text>
+    <text x="536" y="178" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">stack</tspan><tspan fill="#6B7280"> = </tspan><tspan fill="#F3F4F6">"Java 25 • Spring Boot"</tspan><tspan fill="#6B7280">;</tspan></text>
 
-    <text x="517" y="186" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">04</text>
-    <text x="536" y="186" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">db</tspan><tspan fill="#6B7280">    = </tspan><tspan fill="#F3F4F6">"PostgreSQL"</tspan><tspan fill="#6B7280">;</tspan></text>
+    <text x="517" y="194" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">04</text>
+    <text x="536" y="194" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">db</tspan><tspan fill="#6B7280">    = </tspan><tspan fill="#F3F4F6">"PostgreSQL"</tspan><tspan fill="#6B7280">;</tspan></text>
 
-    <text x="517" y="202" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">05</text>
-    <text x="536" y="202" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">async</tspan><tspan fill="#6B7280"> = </tspan><tspan fill="#F3F4F6">"RabbitMQ • Redis"</tspan><tspan fill="#6B7280">;</tspan></text>
+    <text x="517" y="210" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">05</text>
+    <text x="536" y="210" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">async</tspan><tspan fill="#6B7280"> = </tspan><tspan fill="#F3F4F6">"RabbitMQ • Redis"</tspan><tspan fill="#6B7280">;</tspan></text>
 
-    <text x="517" y="218" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">06</text>
-    <text x="536" y="218" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">cloud</tspan><tspan fill="#6B7280"> = </tspan><tspan fill="#F3F4F6">"Azure • Docker"</tspan><tspan fill="#6B7280">;</tspan></text>
+    <text x="517" y="226" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">06</text>
+    <text x="536" y="226" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">cloud</tspan><tspan fill="#6B7280"> = </tspan><tspan fill="#F3F4F6">"Azure • Docker"</tspan><tspan fill="#6B7280">;</tspan></text>
 
-    <text x="517" y="234" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">07</text>
-    <text x="536" y="234" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">focus</tspan><tspan fill="#6B7280"> = </tspan><tspan fill="#F3F4F6">"DevSecOps"</tspan><tspan fill="#6B7280">;</tspan></text>
+    <text x="517" y="242" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">07</text>
+    <text x="536" y="242" fill="#9CA3AF" font-family="Consolas, monospace" font-size="9.5" xml:space="preserve"><tspan fill="#9CA3AF">  String </tspan><tspan fill="#D1D5DB">focus</tspan><tspan fill="#6B7280"> = </tspan><tspan fill="#F3F4F6">"DevSecOps"</tspan><tspan fill="#6B7280">;</tspan></text>
 
-    <text x="517" y="250" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">08</text>
-    <text x="536" y="250" fill="#F3F4F6" font-family="Consolas, monospace" font-size="9.5">}</text>
+    <text x="517" y="258" fill="#4B5563" font-family="Consolas, monospace" font-size="9.5">08</text>
+    <text x="536" y="258" fill="#F3F4F6" font-family="Consolas, monospace" font-size="9.5">}</text>
 
     <!-- Selo hanko 開発 no canto inferior direito -->
-    <rect x="777" y="226" width="28" height="28" rx="3" fill="#0B0C10" stroke="#E11D48" stroke-width="1.5" />
-    <rect x="780.5" y="229.5" width="21" height="21" rx="1.5" fill="none" stroke="#E11D48" stroke-opacity="0.45" stroke-width="0.8" />
-    <text x="791" y="244" text-anchor="middle" fill="#E11D48" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">開発</text>
+    <rect x="777" y="234" width="28" height="28" rx="3" fill="#0B0C10" stroke="#E11D48" stroke-width="1.5" />
+    <rect x="780.5" y="237.5" width="21" height="21" rx="1.5" fill="none" stroke="#E11D48" stroke-opacity="0.45" stroke-width="0.8" />
+    <text x="791" y="252" text-anchor="middle" fill="#E11D48" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700">開発</text>
   </g>
 
-  <!-- Borda sutil externa do banner -->
-  <rect x="0.5" y="0.5" width="899" height="299" rx="12" fill="none" stroke="#1F2029" stroke-width="1" />
+  <!-- Borda externa do banner -->
+  <rect x="0.5" y="0.5" width="899" height="319" rx="12" fill="none" stroke="#1F2029" stroke-width="1" />
 </svg>
