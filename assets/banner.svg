@@ -1,53 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="260" viewBox="0 0 850 260" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="250" viewBox="0 0 850 250" role="img" aria-labelledby="title description">
   <title id="title">Kelvyn Gustavo Humanes — Back-end Developer</title>
-  <desc id="description">Perfil de desenvolvedor com uma janela de código mostrando sua stack Java e DevSecOps.</desc>
+  <desc id="description">Perfil de desenvolvedor com portal Torii e editor Java minimalista.</desc>
   <defs>
     <style>
       .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
       .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-      @keyframes typing { 0%, 10% { width: 0; } 65%, 85% { width: 292px; } 100% { width: 0; } }
+      @keyframes typing { 0%, 8% { width: 0; } 64%, 84% { width: 353px; } 100% { width: 0; } }
       @keyframes cursor { 50% { opacity: 0; } }
-      .typed { animation: typing 6s steps(48, end) infinite; }
-      .cursor { animation: cursor 1s steps(2, start) infinite; }
+      @keyframes cursor-position { 0%, 8% { transform: translateX(-353px); } 64%, 84% { transform: translateX(0); } 100% { transform: translateX(-353px); } }
+      .typed { animation: typing 6s steps(49, end) infinite; }
+      .cursor { animation: cursor 1s steps(2, start) infinite, cursor-position 6s steps(49, end) infinite; }
     </style>
   </defs>
-  <rect x="1" y="1" width="848" height="258" rx="14" fill="#0F0F16" stroke="#262636" stroke-width="2" />
+  <rect x="0.5" y="0.5" width="849" height="249" rx="10" fill="#121218" stroke="#1F1F28" />
 
-  <text class="mono" x="26" y="34" fill="#8B8BA3" font-size="10">~/kelvyn-devsec</text>
-  <circle cx="150" cy="30" r="3" fill="#56D6A3" />
-  <text class="mono" x="160" y="34" fill="#56D6A3" font-size="10">online</text>
-  <text class="mono" x="213" y="34" fill="#8B8BA3" font-size="10">• Itanhaém, SP</text>
+  <g transform="translate(320, 38) scale(1.1)" opacity="0.08">
+    <path d="M 10 20 Q 90 28 170 20 L 176 12 Q 90 20 4 12 Z" fill="#E11D48"/>
+    <rect x="20" y="25" width="140" height="6" rx="1" fill="#E11D48"/>
+    <rect x="26" y="54" width="128" height="7" rx="1" fill="#E11D48"/>
+    <rect x="86" y="31" width="8" height="23" fill="#E11D48"/>
+    <rect x="44" y="31" width="11" height="125" rx="1" fill="#E11D48"/>
+    <rect x="125" y="31" width="11" height="125" rx="1" fill="#E11D48"/>
+    <rect x="40" y="148" width="19" height="8" rx="1" fill="#F3F4F6"/>
+    <rect x="121" y="148" width="19" height="8" rx="1" fill="#F3F4F6"/>
+  </g>
 
-  <text class="sans" x="26" y="91" fill="#F1F0FA" font-size="25" font-weight="700" letter-spacing="-0.6">Kelvyn Gustavo Humanes</text>
-  <text class="mono" x="27" y="119" fill="#B7A2FF" font-size="9.5" letter-spacing="0.35">BACK-END DEVELOPER • JAVA / SPRING BOOT • DEVSECOPS</text>
-  <line x1="26" y1="143" x2="459" y2="143" stroke="#262636" />
-  <text class="sans" x="27" y="166" fill="#A9A9BC" font-size="11">APIs confiáveis, arquitetura bem pensada e segurança.</text>
+  <text class="mono" x="36" y="48" fill="#10B981" font-size="10">~/kelvyn-devsec • online • Itanhaém, SP</text>
+  <text class="sans" x="36" y="88" fill="#F3F4F6" font-size="26" font-weight="700" letter-spacing="-0.6">Kelvyn Gustavo Humanes</text>
+  <text class="mono" x="36" y="112" fill="#9CA3AF" font-size="11" letter-spacing="0.1">BACK-END DEVELOPER • JAVA &amp; SPRING BOOT • DEVSECOPS</text>
+  <line x1="36" y1="130" x2="460" y2="130" stroke="#1F1F28" />
+  <text class="sans" x="36" y="156" fill="#9CA3AF" font-size="13">APIs confiáveis, arquitetura modular e segurança.</text>
+  <text class="mono" x="36" y="194" fill="#E11D48" font-size="12">&gt;</text>
   <clipPath id="typing">
-    <rect class="typed" x="27" y="187" width="0" height="16" />
+    <rect class="typed" x="51" y="181" width="0" height="17" />
   </clipPath>
-  <text class="mono" x="27" y="199" fill="#B7A2FF" font-size="9.5" clip-path="url(#typing)">&gt; rodando ( pulse-desk-api, geek-vault, devsecops )</text>
-  <text class="mono cursor" x="327" y="199" fill="#B7A2FF" font-size="11">▍</text>
+  <text class="mono" x="51" y="194" fill="#F3F4F6" font-size="12" clip-path="url(#typing)">rodando ( pulse-desk-api, geek-vault, devsecops )</text>
+  <rect class="mono cursor" x="404" y="182" width="7" height="15" rx="1" fill="#E11D48" />
 
-  <rect x="487" y="24" width="337" height="212" rx="10" fill="#14141D" stroke="#302F43" />
-  <path d="M497 24h317a10 10 0 0 1 10 10v24H487V34a10 10 0 0 1 10-10Z" fill="#1A1925" />
-  <circle cx="505" cy="40" r="4" fill="#FF6B6B" />
-  <circle cx="519" cy="40" r="4" fill="#F6C760" />
-  <circle cx="533" cy="40" r="4" fill="#56D6A3" />
-  <text class="mono" x="655" y="44" text-anchor="middle" fill="#A9A9BC" font-size="9">Kelvyn.java</text>
-  <text class="mono" x="503" y="75" fill="#77778E" font-size="8.5">01</text>
-  <text class="mono" x="524" y="75" fill="#C5B6FF" font-size="9">public final class Kelvyn {</text>
-  <text class="mono" x="503" y="94" fill="#77778E" font-size="8.5">02</text>
-  <text class="mono" x="524" y="94" fill="#A9A9BC" font-size="9">  String language = <tspan fill="#8BD5CA">"Java 25"</tspan>;</text>
-  <text class="mono" x="503" y="113" fill="#77778E" font-size="8.5">03</text>
-  <text class="mono" x="524" y="113" fill="#A9A9BC" font-size="9">  String framework = <tspan fill="#8BD5CA">"Spring Boot"</tspan>;</text>
-  <text class="mono" x="503" y="132" fill="#77778E" font-size="8.5">04</text>
-  <text class="mono" x="524" y="132" fill="#A9A9BC" font-size="9">  String database = <tspan fill="#8BD5CA">"PostgreSQL"</tspan>;</text>
-  <text class="mono" x="503" y="151" fill="#77778E" font-size="8.5">05</text>
-  <text class="mono" x="524" y="151" fill="#A9A9BC" font-size="9">  String queue = <tspan fill="#8BD5CA">"RabbitMQ"</tspan>;</text>
-  <text class="mono" x="503" y="170" fill="#77778E" font-size="8.5">06</text>
-  <text class="mono" x="524" y="170" fill="#A9A9BC" font-size="9">  String cloud = <tspan fill="#8BD5CA">"Azure"</tspan>;</text>
-  <text class="mono" x="503" y="189" fill="#77778E" font-size="8.5">07</text>
-  <text class="mono" x="524" y="189" fill="#A9A9BC" font-size="9">  String container = <tspan fill="#8BD5CA">"Docker"</tspan>;</text>
-  <text class="mono" x="503" y="208" fill="#77778E" font-size="8.5">08</text>
-  <text class="mono" x="524" y="208" fill="#C5B6FF" font-size="9">}</text>
+  <rect x="500" y="30" width="314" height="190" rx="10" fill="#0D0D12" stroke="#1F1F28" />
+  <path d="M510 30.5h294a10 10 0 0 1 10 10v19h-314v-9a10 10 0 0 1 10-10Z" fill="#121218" />
+  <line x1="501" y1="60" x2="813" y2="60" stroke="#1F1F28" />
+  <circle cx="518" cy="45" r="3" fill="#E11D48" />
+  <circle cx="530" cy="45" r="3" fill="#6B7280" />
+  <circle cx="542" cy="45" r="3" fill="#6B7280" />
+  <text class="mono" x="657" y="49" text-anchor="middle" fill="#9CA3AF" font-size="9">Kelvyn.java</text>
+
+  <text class="mono" x="512" y="77" fill="#6B7280" font-size="8.5">01</text>
+  <text class="mono" x="532" y="77" fill="#F3F4F6" font-size="8.5">public final class Kelvyn {</text>
+  <text class="mono" x="512" y="95" fill="#6B7280" font-size="8.5">02</text>
+  <text class="mono" x="532" y="95" fill="#9CA3AF" font-size="8.5">  String role = <tspan fill="#F3F4F6">"Back-end Dev"</tspan>;</text>
+  <text class="mono" x="512" y="113" fill="#6B7280" font-size="8.5">03</text>
+  <text class="mono" x="532" y="113" fill="#9CA3AF" font-size="8.5">  String stack = <tspan fill="#F3F4F6">"Java 25 • Spring Boot"</tspan>;</text>
+  <text class="mono" x="512" y="131" fill="#6B7280" font-size="8.5">04</text>
+  <text class="mono" x="532" y="131" fill="#9CA3AF" font-size="8.5">  String database = <tspan fill="#F3F4F6">"PostgreSQL"</tspan>;</text>
+  <text class="mono" x="512" y="149" fill="#6B7280" font-size="8.5">05</text>
+  <text class="mono" x="532" y="149" fill="#9CA3AF" font-size="8.5">  String messaging = <tspan fill="#F3F4F6">"RabbitMQ • Redis"</tspan>;</text>
+  <text class="mono" x="512" y="167" fill="#6B7280" font-size="8.5">06</text>
+  <text class="mono" x="532" y="167" fill="#9CA3AF" font-size="8.5">  String cloud = <tspan fill="#F3F4F6">"Azure • Docker"</tspan>;</text>
+  <text class="mono" x="512" y="185" fill="#6B7280" font-size="8.5">07</text>
+  <text class="mono" x="532" y="185" fill="#9CA3AF" font-size="8.5">  String goal = <tspan fill="#F3F4F6">"AppSec / DevSecOps"</tspan>;</text>
+  <text class="mono" x="512" y="203" fill="#6B7280" font-size="8.5">08</text>
+  <text class="mono" x="532" y="203" fill="#F3F4F6" font-size="8.5">}</text>
+  <rect x="782" y="186" width="24" height="24" rx="2" fill="#0D0D12" stroke="#E11D48" stroke-width="1.5" />
+  <text x="794" y="202" text-anchor="middle" fill="#E11D48" font-family="serif" font-size="9">開発</text>
 </svg>
