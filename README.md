@@ -1,16 +1,21 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Banner GitHub" width="100%" />
+  <img src="./assets/banner.svg" alt="Kelvyn Gustavo Humanes — Back-end Developer" width="100%" />
 </p>
 
-## SOBRE MIM
+<p align="center">
+  <img src="./assets/whoami.svg" alt="Terminal: whoami" width="100%" />
+  <img src="./assets/stack.svg" alt="Terminal: stack.log" width="100%" />
+</p>
 
-Desenvolvedor **Back-end** focado em **Java** e **Spring Boot**, estudante de **Análise e Desenvolvimento de Sistemas na FATEC Praia Grande**, com experiência prática na construção de APIs RESTful, modelagem de bancos de dados relacionais com **PostgreSQL** e hospedagem de aplicações em ambiente **Linux na Microsoft Azure**. Focado em atuar como desenvolvedor back-end júnior ou estagiário, unindo engenharia de software, redes e cibersegurança com objetivo de especialização em **DevSecOps**.
+<p align="center">
+  <img src="./assets/sobre.svg" alt="Sobre Kelvyn" width="100%" />
+</p>
 
-- 🔭 Trabalhando atualmente em: **Pulse Desk API** e **Geek Vault Management (GVM)**
-- 🌱 Aprofundando estudos em: **Spring Security**, **RabbitMQ**, **Redis**, **Docker**, **Cloud (Azure)** e **AppSec / DevSecOps**
-- 🐧 Ambiente diário: **Fedora Linux (KDE)**, **PostgreSQL**, **DBeaver** e **VS Code**
-- 🌐 Portfólio & Contato: [Portfólio Web](https://kelvyn-devsec-portfolio.kelvyn-humanes.workers.dev) • [LinkedIn](https://www.linkedin.com/in/kelvyn-gustavo-humanes/) • `kelvyn.humanes@gmail.com`
-- 🗣️ Idiomas: **Português** (Nativo) • **Inglês** (B1)
+<p align="center">
+  <a href="https://www.linkedin.com/in/kelvyn-gustavo-humanes/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://kelvyn-devsec-portfolio.kelvyn-humanes.workers.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Acessar-7C5CFC?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfólio" /></a>
+  <a href="mailto:kelvyn.humanes@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 

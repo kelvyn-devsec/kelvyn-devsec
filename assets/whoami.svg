@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="48" viewBox="0 0 850 48" role="img" aria-labelledby="title">
+  <title id="title">Terminal: whoami</title>
+  <rect x="1" y="1" width="848" height="46" rx="9" fill="#0F0F16" stroke="#262636" stroke-width="2" />
+  <text x="20" y="29" fill="#77778E" font-family="Consolas, monospace" font-size="10">01</text>
+  <text x="48" y="29" fill="#B7A2FF" font-family="Consolas, monospace" font-size="10">kelvyn@github:~$</text>
+  <text x="185" y="29" fill="#F1F0FA" font-family="Consolas, monospace" font-size="10">whoami</text>
+  <text x="265" y="29" fill="#A9A9BC" font-family="Consolas, monospace" font-size="10">Kelvyn Gustavo Humanes</text>
+  <rect x="416" y="18" width="7" height="13" rx="1" fill="#B7A2FF">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+  </rect>
+</svg>

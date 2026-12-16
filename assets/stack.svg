@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="48" viewBox="0 0 850 48" role="img" aria-labelledby="title">
+  <title id="title">Terminal: stack.log</title>
+  <rect x="1" y="1" width="848" height="46" rx="9" fill="#0F0F16" stroke="#262636" stroke-width="2" />
+  <text x="20" y="29" fill="#77778E" font-family="Consolas, monospace" font-size="10">02</text>
+  <text x="48" y="29" fill="#B7A2FF" font-family="Consolas, monospace" font-size="10">kelvyn@github:~$</text>
+  <text x="185" y="29" fill="#F1F0FA" font-family="Consolas, monospace" font-size="10">cat stack.log</text>
+  <text x="278" y="29" fill="#8BD5CA" font-family="Consolas, monospace" font-size="9.5">Java 25 • Spring Boot • PostgreSQL • RabbitMQ • Azure • Docker</text>
+  <rect x="650" y="18" width="7" height="13" rx="1" fill="#B7A2FF">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+  </rect>
+</svg>

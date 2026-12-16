@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="240" viewBox="0 0 850 240" role="img" aria-labelledby="title description">
+  <title id="title">Sobre Kelvyn</title>
+  <desc id="description">Resumo profissional, projetos, estudos, tecnologias em aprendizado e idiomas.</desc>
+  <rect x="1" y="1" width="848" height="238" rx="13" fill="#0F0F16" stroke="#262636" stroke-width="2" />
+  <text x="25" y="32" fill="#F1F0FA" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700">SOBRE MIM</text>
+  <text x="25" y="55" fill="#A9A9BC" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">Desenvolvedor back-end focado em Java e Spring Boot, estudante de Análise e Desenvolvimento de Sistemas</text>
+  <text x="25" y="72" fill="#A9A9BC" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">na FATEC Praia Grande. Construo APIs RESTful com PostgreSQL e busco unir engenharia de software,</text>
+  <text x="25" y="89" fill="#A9A9BC" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">redes e cibersegurança na minha jornada para DevSecOps.</text>
+  <line x1="25" y1="104" x2="825" y2="104" stroke="#262636" />
+
+  <text x="25" y="128" fill="#56D6A3" font-family="Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">AGORA</text>
+  <text x="151" y="128" fill="#D6D5E2" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10">Pulse Desk API e Geek Vault Management</text>
+
+  <text x="25" y="153" fill="#B7A2FF" font-family="Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">ESTUDO</text>
+  <text x="151" y="153" fill="#D6D5E2" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10">ADS na FATEC Praia Grande (2025–2027)</text>
+
+  <text x="25" y="178" fill="#67C8F2" font-family="Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">CONSTRUINDO</text>
+  <text x="151" y="178" fill="#D6D5E2" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10">APIs RESTful, integrações assíncronas e aplicações back-end com Java e Spring Boot</text>
+
+  <text x="25" y="203" fill="#F6C760" font-family="Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">APRENDENDO</text>
+  <text x="151" y="203" fill="#D6D5E2" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10">Spring Security, RabbitMQ, Redis, Docker, Azure e AppSec / DevSecOps</text>
+
+  <text x="25" y="228" fill="#FF8E9E" font-family="Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5">IDIOMAS</text>
+  <text x="151" y="228" fill="#D6D5E2" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10">Português (nativo) • Inglês (B1)</text>
+</svg>
