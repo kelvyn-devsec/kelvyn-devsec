@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kelvyn-gustavo-humanes/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-121218?style=for-the-badge&amp;color=121218&amp;labelColor=E11D48&amp;logo=linkedin&amp;logoColor=F3F4F6" alt="LinkedIn" /></a>
-  <a href="https://kelvyn-devsec-portfolio.kelvyn-humanes.workers.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Acessar-121218?style=for-the-badge&amp;color=121218&amp;labelColor=E11D48&amp;logo=firefoxbrowser&amp;logoColor=F3F4F6" alt="Portfólio" /></a>
-  <a href="mailto:kelvyn.humanes@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-121218?style=for-the-badge&amp;color=121218&amp;labelColor=E11D48&amp;logo=gmail&amp;logoColor=F3F4F6" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/kelvyn-gustavo-humanes/">LinkedIn</a> ·
+  <a href="https://kelvyn-devsec-portfolio.kelvyn-humanes.workers.dev/">Portfolio</a> ·
+  <a href="tel:+5511992262533">Número: 11 99226-2533</a> ·
+  <a href="mailto:kelvyn.humanes@gmail.com">Email: kelvyn.humanes@gmail.com</a>
 </p>
 
 <p align="center">
